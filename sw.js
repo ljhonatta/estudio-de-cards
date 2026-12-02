@@ -1,5 +1,5 @@
 // Service worker do Estúdio de Cards. A versão muda a cada build (build.py).
-const VERSION = "3c2ac8a242";
+const VERSION = "250c1ce6a1";
 const CACHE = "estudio-" + VERSION;
 const SHELL = [
   "./",
